@@ -1,6 +1,6 @@
 ## Group Members and Work Breakdown
 Day - 1
- - Create front/backend skeletons
+ - Setup front/backend skeletons
  - User Auth / Session Form / Home Page
  - Google Maps API
 	
