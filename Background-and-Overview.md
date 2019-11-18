@@ -9,6 +9,6 @@ Our application will display a list of events and once you have a general idea o
 
 * Social: Friends or no friends, events are usually more fun with more people. So we let our users anonymously indicate their interest.
 
-* Spontaneous: We don’t want users to be bogged down by the sheer mass of options in the next coming days, weeks, and months. We put emphasis on the _now_ and filter events that aren't happening in the very near future. What now, not what later.
+* Spontaneous: We don’t want users to be bogged down by the sheer mass of options in the next coming days, weeks, and months. We put emphasis on the _now_ and filter events that aren't happening in the very near future. What _now_, not what later.
 
 WhatNow, is a web-based app primarily built on the MERN stack (comprised of MongoDB, Express, React, and Node).
