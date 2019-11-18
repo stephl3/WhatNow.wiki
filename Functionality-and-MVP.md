@@ -1,5 +1,5 @@
 ## Functionality and MVPs
-- [ ] User authorization: sign up and log in (include FaceBook/Google/demo login options)
+- [ ] User authorization: sign up and log in (include demo login option)
 - [ ] Splash page showcasing top SF destinations
 - [ ] Implement Google Maps API and scrape updated list of places everyday at 5am
 - [ ] Users can hit the “WhatNow?” button which triggers a fun, spontaneous animation presenting a randomly selected place/event
