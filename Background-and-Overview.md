@@ -6,6 +6,7 @@ Sometimes, plans fall through, and you find yourself in a state of social limbo.
 
 * Simple: When you and your friends aren’t sure what to do, it’s scary to go on a limb and put ideas that they may or may not be so excited for. So put your search bar and suggestions away and click on that “What Now” button. 
 Our application will display a list of events in the area and once you have a general idea of what’s our there, you can narrow your options by applying filters.
+
 We don’t want users to be bogged down by the sheer mass of options in the next coming days, weeks, and months. We put emphasis on the _now_ and filter events that aren't happening in the very near future. What now, not what later.
 
 WhatNow, is a web-based app primarily built on the MERN stack (comprised of MongoDB, Express, React, and Node).
