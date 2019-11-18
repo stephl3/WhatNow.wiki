@@ -1,6 +1,6 @@
 ## Group Members and Work Breakdown
 Day - 1
-	User Auth / Session Form / Home..? 
+	User Auth / Session Form / Home Page
 	Google Maps API
 	
 Day - 2
