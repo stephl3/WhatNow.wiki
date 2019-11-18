@@ -14,12 +14,29 @@ Sometimes, plans fall through, and you catch yourself in a state of limbo and yo
 - [ ] Users can view places to go
 - [ ] What now/spin button AND THEN filters if wanted
 - [ ] Google Maps API
-- [ ] Users have friends
+- [ ] Users have friends: allowing users to see others that are going or interested in certain events.
 - [ ] Sockets to update social info such as user: “going”, “interested”, etc
 
 ### Bonus Features
-- [ ] Google Calendar API
+- [ ] Google Calendar API : allowing users to see real-time events near them.
 
+
+## Technologies and Technical Challenges
+
+MERN Stack
+ - This web app uses the MERN Stack(MongoDB, Express.js, React.js, and Node.js). Using MERN stack gave us the flexibility of using Javascript on both the frontend and backend. 
+ - User information and recorded events history is stored in MongoDB allowing Node.js scripts to post and fetch data displaying through the React front-end
+
+WebSockets
+ - Allows interaction between different users regarding events and activities that are happening around them.
+
+Google Maps API
+ - Allows the app to locate the users location and pinpoint certain activities around them.
+
+Google Events API
+ - Realtime data on events that are currently happening or will happen around the user.
+
+## Group Members and Work Breakdown
 Day - 1
 	User Auth / Session Form / Home..? 
 	Google Maps API
@@ -41,13 +58,6 @@ Day - 6
 	Defer to next cohort?
 
 Day - 7
-
-
-## Technologies and Technical Challenges
-Sockets?
-
-## Group Members and Work Breakdown
-Note: proposal must have a day-by-day breakdown for each individual. See sample proposal for clarification.
 
 Refresh events every day at 5 am
 
