@@ -1,4 +1,5 @@
 ## Group Members and Work Breakdown
+**Christopher Trinh, Nathaniel Kevin Suriawijaya, Lisa Wen, Stephen Lee**
 Day - 1
  - Setup front/backend skeletons
  - User Auth / Session Form / Home Page
