@@ -10,5 +10,5 @@
 **Google Maps API**
  - Allows the app to locate the users location and pinpoint certain activities around them.
 
-**Google Events API**
+**Google Calendar API**
  - Realtime data on events that are currently happening or will happen around the user.
