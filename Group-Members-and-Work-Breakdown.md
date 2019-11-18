@@ -1,27 +1,23 @@
 ## Group Members and Work Breakdown
 **Christopher Trinh, Nathaniel Kevin Suriawijaya, Lisa Wen, Stephen Lee**
 
-Day - 1
- - Setup backend routes and databases for users and events
- - Setup user auth with session form modal for signup and login
- - Implement Google Maps API with routine data scraping
- - Splash page and "What Now?" button
+### Monday, November 18
+ * Setup backend routes and databases for users and events - **Stephen**
+ * Setup user auth with session form modal for signup and login - **Lisa**
+ * Implement Google Maps API with routine data scraping - **Chris/Kevin**
 	
-Day - 2
- - Splash Page + Main button
+### Tuesday, November 19
+ * Splash page and "What Now?" button - ****
 
-Day - 3
- - Filtering events by categories (duration, popularity, activity/interest) 
+### Wednesday, November 20
+ * Filtering events by categories (duration, popularity, activity/interest) 
 Behavior tree
 
-Day - 4
- - Friends (invite others, attendance status)
+### Thursday, November 21
+ * Friends (invite others, attendance status)
 
-Day - 5
- - Styling day :D
+### Friday, November 22
+ * Styling day
 
-Day - 6
- - Defer to next cohort?
-
-Day - 7
- - 
+### Weekend, November 23 - 24
+ * Refactor code and continue styling
