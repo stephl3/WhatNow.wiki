@@ -1,22 +1,24 @@
 ## Group Members and Work Breakdown
 Day - 1
-	User Auth / Session Form / Home Page
-	Google Maps API
+ - Create 
+ - User Auth / Session Form / Home Page
+ - Google Maps API
 	
 Day - 2
-	Splash Page + Main button
+ - Splash Page + Main button
 
 Day - 3
-	Filtering events by categories (duration, popularity, activity/interest) 
+ - Filtering events by categories (duration, popularity, activity/interest) 
 Behavior tree
 
 Day - 4
-	Friends (invite others, attendance status)
+ - Friends (invite others, attendance status)
 
 Day - 5
-	Styling day :D
+ - Styling day :D
 
 Day - 6
-	Defer to next cohort?
+ - Defer to next cohort?
 
 Day - 7
+ - 
