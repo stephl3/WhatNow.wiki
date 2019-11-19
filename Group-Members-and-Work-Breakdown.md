@@ -2,17 +2,17 @@
 **Christopher Trinh, Nathaniel Kevin Suriawijaya, Lisa Wen, Stephen Lee**
 
 ### Monday, November 18
- * Setup backend routes and databases for users and events - **Stephen**
+ * Setup backend routes and databases for users - **Stephen**
  * Setup user auth with session form modal for signup and login - **Lisa/Stephen**
  * Implement Google Maps API with routine data scraping - **Chris/Kevin**
  * Setup splash page and nav bar - **Lisa**
-	
+
 ### Tuesday, November 19
- * Setup events backend and frontend with Google Maps API data - **Chris/Kevin**
- * Users' attendance status is automatically updated according to event attendance - ****
- * Users have friends (ability to invite others to events and view others' attendance status) - ****
- * "What Now?" button - **Lisa**
- * modal animations - **Stephen**
+ * Setup backend routes and databases for events - **Kevin**
+ * Setup frontend event components - **Kevin/Chris**
+ * "What Now?" button / main page components - **Chris**
+ * Setup backend routes, user associations, and frontend components for friends - **Lisa**
+ * Modal animations and research additional APIs to aggregate - **Stephen**
 
 ### Wednesday, November 20
  * Filtering events by categories (duration, popularity, activity/interest) 
