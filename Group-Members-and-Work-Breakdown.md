@@ -5,9 +5,12 @@
  * Setup backend routes and databases for users and events - **Stephen**
  * Setup user auth with session form modal for signup and login - **Lisa**
  * Implement Google Maps API with routine data scraping - **Chris/Kevin**
+ * Setup splash page and navbar - **Lisa**
 	
 ### Tuesday, November 19
- * Splash page and "What Now?" button - ****
+ * "What Now?" button - ****
+ * Users' attendance status is automatically updated according to event attendance
+ * Users have friends (ability to invite others to events and view others' attendance status)
 
 ### Wednesday, November 20
  * Filtering events by categories (duration, popularity, activity/interest) 
