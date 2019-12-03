@@ -1,4 +1,4 @@
-Check out WhatNow live!
+Check out WhatNow [live](http://wut-now.herokuapp.com/#/)!
 
 * [Background and Overview](https://github.com/stephl3/WhatNow/wiki/Background-and-Overview)
 * [Functionality and MVPs](https://github.com/stephl3/WhatNow/wiki/Functionality-and-MVP)
